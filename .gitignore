@@ -1,0 +1,11 @@
+# Arduino build output (recreated every time you compile)
+.build/
+build/
+
+# Junk files made by Windows and macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Passwords, such as your Wi-Fi details later on
+secrets.h
